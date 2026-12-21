@@ -15,7 +15,7 @@
 | `Fangan/` | Windows 桌面端 | .NET 8 WPF (+WinForms 托盘) | 命名空间 `ME` | v2.3.15.0 |
 
 - 两端**数据格式完全兼容**（同一套 JSON 文件名与字段），备份/云同步互通，功能对齐。
-- 桌面端仓库：github.com/nailao946/ME；安卓端仓库：github.com/nailao946/ME-PE；云同步数据仓库：**ME-Data**。
+- 桌面端仓库：github.com/nailao946/me-personal-management-desktop；安卓端仓库：github.com/nailao946/me-personal-management-android；云同步数据仓库：**ME-Data**。
 - 工作区根目录：`C:\Users\admin\Desktop\ME`（本文与其同目录）。
 
 ---

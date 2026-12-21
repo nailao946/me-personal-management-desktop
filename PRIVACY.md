@@ -30,4 +30,4 @@ ME（桌面版「目标地图」与安卓版 ME-PE）是一款 100% 本地优先
 
 ## 联系方式
 
-如有任何隐私相关的问题，请通过 [GitHub Issues](https://github.com/nailao946/ME/issues) 联系。
+如有任何隐私相关的问题，请通过 [GitHub Issues](https://github.com/nailao946/me-personal-management-desktop/issues) 联系。

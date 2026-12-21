@@ -6,14 +6,14 @@
 
 一款纯本地运行的个人管理系统（Windows 桌面端），帮助你规划目标、追踪时间、管理任务、记录健康数据，保护你的隐私数据安全。
 
-[![Release](https://img.shields.io/github/v/release/nailao946/ME)](https://github.com/nailao946/ME/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/nailao946/ME/total)](https://github.com/nailao946/ME/releases/latest)
+[![Release](https://img.shields.io/github/v/release/nailao946/me-personal-management-desktop)](https://github.com/nailao946/me-personal-management-desktop/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/nailao946/me-personal-management-desktop/total)](https://github.com/nailao946/me-personal-management-desktop/releases/latest)
 ![.NET 8](https://img.shields.io/badge/.NET-8-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20WPF-purple)
 ![License](https://img.shields.io/badge/License-MIT-green)
-[![Stars](https://img.shields.io/github/stars/nailao946/ME?style=social)](https://github.com/nailao946/ME/stargazers)
+[![Stars](https://img.shields.io/github/stars/nailao946/me-personal-management-desktop?style=social)](https://github.com/nailao946/me-personal-management-desktop/stargazers)
 
-**⬇️ [下载最新版](https://github.com/nailao946/ME/releases/latest)** · 📱 [安卓版 ME-PE](https://github.com/nailao946/ME-PE)
+**⬇️ [下载最新版](https://github.com/nailao946/me-personal-management-desktop/releases/latest)** · 📱 [安卓版 ME-PE](https://github.com/nailao946/me-personal-management-android)
 
 </div>
 
@@ -179,7 +179,7 @@
 
 ```bash
 # 克隆项目
-git clone https://github.com/nailao946/ME.git
+git clone https://github.com/nailao946/me-personal-management-desktop.git
 cd ME
 
 # 构建
@@ -210,7 +210,7 @@ dotnet publish "ME\ME.csproj" -c Release -r win-x64 --self-contained true -p:Pub
 
 ## 联系作者
 
-- 🔗 GitHub：[github.com/nailao946/ME](https://github.com/nailao946/ME)
+- 🔗 GitHub：[github.com/nailao946/me-personal-management-desktop](https://github.com/nailao946/me-personal-management-desktop)
 - 📱 微信：`shuaim888888`（点击设置页微信号可复制）
 
 欢迎反馈建议、提交 Issue 与 PR！
@@ -231,7 +231,7 @@ MIT
 - **自定义模块**：左侧导航新增「自定义模块」，像「健康」一样创建任意记录块（数值/文本/时间/是否/单选字段），带趋势图，PC 与安卓数据互通，设置内附使用教程
 - **目标自定义颜色**：目标支持 ColorHex 自定义色（与安卓端互通）
 - **任务手动排序修复**：拖拽落点按分区计算，同时保存 Priority + SortOrder，主任务/子任务排序均正常
-- 安卓版：[github.com/nailao946/ME-PE](https://github.com/nailao946/ME-PE)
+- 安卓版：[github.com/nailao946/me-personal-management-android](https://github.com/nailao946/me-personal-management-android)
 
 
 ---
@@ -241,7 +241,7 @@ MIT
 - **窗口边框修复**：去掉窗口外圈投影留边，边框贴住窗口最边缘，不再有黑色一圈
 - **GitHub 账号授权登录**：设置 → GitHub 云同步 →「账号授权登录」，自动打开网页登录并点 Authorize 即可拿 Token（GitHub Device Flow，OAuth App「ME 目标地图」），无需再手动创建 PAT；仍保留手动填 Token 和退出登录
 - **自定义模块重做**：模块切换 chips + 模块仪表盘 —— 内置今日/本周/累计/连续天数统计卡；可自行添加统计组件（数值统计【求和/平均/最大/最小/最新/记录数 × 今日/本周/本月/全部】、趋势折线图、分布占比环形图、连续打卡），组件点击可改、可删；最近记录直显卡片
-- 安卓版：[github.com/nailao946/ME-PE](https://github.com/nailao946/ME-PE)（同版本支持账号授权登录）
+- 安卓版：[github.com/nailao946/me-personal-management-android](https://github.com/nailao946/me-personal-management-android)（同版本支持账号授权登录）
 
 
 ---
@@ -250,7 +250,7 @@ MIT
 
 - **GitHub 一键云同步**：账号授权登录成功后自动在你的账号下创建私有仓库 **ME-OKR** 并写入配置（已存在则直接用），上传/下载时若仓库未配置也会自动补建——登录完就能直接上传/下载，无需手填仓库名
 - **自定义模块弹窗显示修复**：输入框/下拉框统一显式高度，图标 emoji 强制 Segoe UI Emoji 字体，文字与符号不再被裁一半（原因见下）
-- 安卓版 v2.2.0：[github.com/nailao946/ME-PE](https://github.com/nailao946/ME-PE)（喝水页重做、通知栏计时、子目标任务化、左滑操作、转场优化）
+- 安卓版 v2.2.0：[github.com/nailao946/me-personal-management-android](https://github.com/nailao946/me-personal-management-android)（喝水页重做、通知栏计时、子目标任务化、左滑操作、转场优化）
 
 
 ---
@@ -260,7 +260,7 @@ MIT
 - **修复自动建仓 HTTP 403**：登录后拉取账号名、创建 ME-OKR 仓库的请求此前漏带 Authorization 头（被 GitHub 当匿名请求限流拒绝），已修复——账号授权登录后自动建仓/配置现在可以正常走通
 - **仓库名只填 ME-OKR 即可**：不再强制 owner/name 格式，上传/下载时自动补当前账号前缀（nailao946/ME-OKR）；仓库输入框默认值即为 ME-OKR
 - **登录状态持久**：Token 加密保存在本机，重启应用后仍显示"已登录：账号名"（没有缓存账号名时会自动补拉一次），无需重复登录
-- 安卓版 v2.2.1：[github.com/nailao946/ME-PE](https://github.com/nailao946/ME-PE)
+- 安卓版 v2.2.1：[github.com/nailao946/me-personal-management-android](https://github.com/nailao946/me-personal-management-android)
 
 ---
 
@@ -273,7 +273,7 @@ MIT
   - 设置页重构为**分类导航**（外观 / 通用 / 专注与统计 / 数据与备份 / GitHub 同步 / 自定义模块 / AI 分析 / 关于），左侧大类右侧一页，不再是超长滚动页
   - 自定义颜色全面改**圆形颜料盘**：时间标签编辑器去掉 Hex 输入，自定义模块编辑器改为点色球弹出色盘（色板与安卓端 24 色一致）
 - **云同步防覆盖**：记录每个文件上次同步后的云端版本（sha），上传时若发现云端文件比本地新（别的设备改过），自动跳过并提示"请先下载数据"，避免把手机端的新数据覆盖掉
-- 安卓版 v2.3.0：[github.com/nailao946/ME-PE](https://github.com/nailao946/ME-PE)（盘点页时间统计、左滑交互修复、色盘选择器、目标/任务进度条、打卡率、任务关联时间标签、容器管理、设置分页）
+- 安卓版 v2.3.0：[github.com/nailao946/me-personal-management-android](https://github.com/nailao946/me-personal-management-android)（盘点页时间统计、左滑交互修复、色盘选择器、目标/任务进度条、打卡率、任务关联时间标签、容器管理、设置分页）
 
 ---
 
@@ -289,7 +289,7 @@ MIT
 ## v2.3.2 更新日志
 
 - 目标模型新增 `TimeTagId`（绑定时间标签）字段，与安卓端 v2.4.0 互通：安卓端给目标绑定时间标签后，PC 可正常读保该字段不丢失（PC 端绑定界面下一版补充）
-- 安卓版 v2.4.0：[github.com/nailao946/ME-PE](https://github.com/nailao946/ME-PE)（打卡率修复、左滑内圆角、拖动修复与落点虚影、目标拖动排序、量化交互对齐 PC、任务条时间标签、目标绑定时间标签、时间标签按钮组+管理、全色 HSV 调色盘、日期条紧凑+今天按钮）
+- 安卓版 v2.4.0：[github.com/nailao946/me-personal-management-android](https://github.com/nailao946/me-personal-management-android)（打卡率修复、左滑内圆角、拖动修复与落点虚影、目标拖动排序、量化交互对齐 PC、任务条时间标签、目标绑定时间标签、时间标签按钮组+管理、全色 HSV 调色盘、日期条紧凑+今天按钮）
 
 ---
 
@@ -303,7 +303,7 @@ MIT
 
 ## v2.3.5 更新日志
 
-- **关于页新增「提意见 / Bug」反馈入口**：点击打开反馈弹窗，写完建议或问题一键提交，直接作为 Issue 创建到项目 GitHub 仓库（github.com/nailao946/ME）
+- **关于页新增「提意见 / Bug」反馈入口**：点击打开反馈弹窗，写完建议或问题一键提交，直接作为 Issue 创建到项目 GitHub 仓库（github.com/nailao946/me-personal-management-desktop）
   - 复用「数据与备份」中已绑定的 GitHub 账号（任何账号都能在公开仓库提 issue，无需仓库写权限）
   - 第一行自动作为 Issue 标题（过长截断），正文末尾自动附上版本号与系统信息，便于定位问题
   - 未绑定 GitHub / 内容为空 / 网络失败均给出明确提示，提交中按钮禁用防重复提交

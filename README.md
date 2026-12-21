@@ -6,14 +6,14 @@
 
 A fully local personal management system for Windows: plan goals, track time, manage tasks and record health data — your data never leaves your device.
 
-[![Release](https://img.shields.io/github/v/release/nailao946/ME)](https://github.com/nailao946/ME/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/nailao946/ME/total)](https://github.com/nailao946/ME/releases/latest)
+[![Release](https://img.shields.io/github/v/release/nailao946/me-personal-management-desktop)](https://github.com/nailao946/me-personal-management-desktop/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/nailao946/me-personal-management-desktop/total)](https://github.com/nailao946/me-personal-management-desktop/releases/latest)
 ![.NET 8](https://img.shields.io/badge/.NET-8-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20WPF-purple)
 ![License](https://img.shields.io/badge/License-MIT-green)
-[![Stars](https://img.shields.io/github/stars/nailao946/ME?style=social)](https://github.com/nailao946/ME/stargazers)
+[![Stars](https://img.shields.io/github/stars/nailao946/me-personal-management-desktop?style=social)](https://github.com/nailao946/me-personal-management-desktop/stargazers)
 
-**⬇️ [Download the latest release](https://github.com/nailao946/ME/releases/latest)** · 📱 [Android version (ME-PE)](https://github.com/nailao946/ME-PE)
+**⬇️ [Download the latest release](https://github.com/nailao946/me-personal-management-desktop/releases/latest)** · 📱 [Android version (ME-PE)](https://github.com/nailao946/me-personal-management-android)
 
 </div>
 
@@ -175,13 +175,13 @@ Data lives under `%LOCALAPPDATA%/ME/JsonData/` (plain JSON — easy to copy and 
 
 ### Download
 
-Grab the latest prebuilt zip from [Releases](https://github.com/nailao946/ME/releases/latest), unzip and run `ME.exe`.
+Grab the latest prebuilt zip from [Releases](https://github.com/nailao946/me-personal-management-desktop/releases/latest), unzip and run `ME.exe`.
 
 ### Build from source
 
 ```bash
 # clone
-git clone https://github.com/nailao946/ME.git
+git clone https://github.com/nailao946/me-personal-management-desktop.git
 cd ME
 
 # build
@@ -212,7 +212,7 @@ dotnet publish "ME\ME.csproj" -c Release -r win-x64 --self-contained true -p:Pub
 
 ## Contact
 
-- 🔗 GitHub: [github.com/nailao946/ME](https://github.com/nailao946/ME)
+- 🔗 GitHub: [github.com/nailao946/me-personal-management-desktop](https://github.com/nailao946/me-personal-management-desktop)
 - 📱 WeChat: `shuaim888888` (tap the WeChat number in Settings to copy)
 
 Feedback, issues and PRs are welcome — in either language!
@@ -286,4 +286,4 @@ MIT
 - **Daily records for quantitative tasks**: once a no-schedule quantitative task has a daily target, a check-in whose daily increment reaches that target records a per-day completion — both the check-in heatmap and review statistics can now show quantitative completions by day
 - Android companion (v2.4.38): same statistics on the Review screen, "All" time stats as a 12-month monthly bar chart, fixed the check-in heatmap never lighting up for recurring tasks
 
-📖 Full changelog (Chinese): [README_CN.md](README_CN.md) · 📱 Android version: [ME-PE](https://github.com/nailao946/ME-PE)
+📖 Full changelog (Chinese): [README_CN.md](README_CN.md) · 📱 Android version: [ME-PE](https://github.com/nailao946/me-personal-management-android)
