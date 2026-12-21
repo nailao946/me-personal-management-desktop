@@ -1,16 +1,16 @@
 <div align="center">
 
-# ME — Personal Management System (Goals · Tasks · Time · Health)
+# 🎯 ME — Personal Management System (Goals · Tasks · Time · Health)
 
 [简体中文](README_CN.md) | **English**
 
 A fully local personal management system for Windows: plan goals, track time, manage tasks and record health data — your data never leaves your device.
 
-[![Release](https://img.shields.io/github/v/release/nailao946/me-personal-management-desktop)](https://github.com/nailao946/me-personal-management-desktop/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/nailao946/me-personal-management-desktop/total)](https://github.com/nailao946/me-personal-management-desktop/releases/latest)
-![.NET 8](https://img.shields.io/badge/.NET-8-blue)
-![Platform](https://img.shields.io/badge/Platform-Windows%20WPF-purple)
-![License](https://img.shields.io/badge/License-MIT-green)
+[![Release](https://img.shields.io/github/v/release/nailao946/me-personal-management-desktop?style=flat-square)](https://github.com/nailao946/me-personal-management-desktop/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/nailao946/me-personal-management-desktop/total?style=flat-square)](https://github.com/nailao946/me-personal-management-desktop/releases/latest)
+![.NET 8](https://img.shields.io/badge/.NET-8-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Windows%20WPF-0078D6?style=flat-square&logo=windows&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 [![Stars](https://img.shields.io/github/stars/nailao946/me-personal-management-desktop?style=social)](https://github.com/nailao946/me-personal-management-desktop/stargazers)
 
 **⬇️ [Download the latest release](https://github.com/nailao946/me-personal-management-desktop/releases/latest)** · 📱 [Android version (ME-PE)](https://github.com/nailao946/me-personal-management-android)
@@ -21,7 +21,18 @@ A fully local personal management system for Windows: plan goals, track time, ma
 
 ---
 
-## Feature Overview
+## ✨ Highlights
+
+- 🔒 **Fully local** — plain JSON files under `%LOCALAPPDATA%/ME/JsonData/`, no database, no account, no telemetry
+- 🧩 **Eight modules in one window** — Tasks, Goals, Calendar, Goal Map, Review, Time Tracking, Health and Settings
+- 💚 **Health tracking built in** — sleep, body, water, mood, uric acid, exercise, sedentary, medication, comparison charts and AI analysis
+- 📱 **Desktop + Android twins** — the Android app reads the same JSON format, so data moves between them directly
+- ☁️ **Optional cloud sync** — GitHub / Gitee / WebDAV with anti-overwrite protection and conflict resolution
+- 🤖 **Bring your own AI** — DeepSeek / Tongyi / Zhipu or any OpenAI-compatible service; API keys are encrypted with DPAPI
+
+---
+
+## 🧩 Feature Overview
 
 | Module | Features |
 |--------|----------|
@@ -36,7 +47,7 @@ A fully local personal management system for Windows: plan goals, track time, ma
 
 ---
 
-## Health Module (💚)
+## 💚 Health Module
 
 Modeled after Apple's Health app, all data stored locally:
 
@@ -54,7 +65,7 @@ Modeled after Apple's Health app, all data stored locally:
 | 📊 Compare | Overlay multiple health parameters (water / sleep / weight / uric acid / mood) on one trend chart to spot correlations |
 | 🤖 AI Analysis | Send selected parameters to an AI provider for correlation analysis (DeepSeek and any OpenAI-compatible service — see Settings → AI Analysis) |
 
-### Importing health data (Xiaomi Mi Fitness)
+### 📥 Importing health data (Xiaomi Mi Fitness)
 
 Xiaomi offers no public real-time API; the only official data channel is the **privacy-center export**:
 
@@ -64,7 +75,7 @@ Xiaomi offers no public real-time API; the only official data channel is the **p
 
 ---
 
-## Core Features in Detail
+## 🔍 Core Features in Detail
 
 ### 📋 Task Management
 
@@ -120,7 +131,7 @@ Xiaomi offers no public real-time API; the only official data channel is the **p
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 | Category | Technology |
 |----------|------------|
@@ -134,7 +145,13 @@ Xiaomi offers no public real-time API; the only official data channel is the **p
 | Color picker | Windows Forms ColorDialog |
 | AI | OpenAI-compatible Chat Completions API (DeepSeek etc.) |
 
-### Dependency
+![C#](https://img.shields.io/badge/C%23-333333?style=flat-square&logo=csharp&logoColor=white)
+![.NET 8](https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat-square)
+![ModernWpf](https://img.shields.io/badge/ModernWpf-0.9.6-0078D6?style=flat-square)
+![JSON](https://img.shields.io/badge/Storage-Local%20JSON-000000?style=flat-square&logo=json&logoColor=white)
+
+### 📦 Dependency
 
 ```xml
 <PackageReference Include="ModernWpfUI" Version="0.9.6" />
@@ -144,7 +161,7 @@ ModernWpfUI is the only NuGet package; everything else ships with .NET 8.
 
 ---
 
-## Data Storage
+## 💾 Data Storage
 
 Data lives under `%LOCALAPPDATA%/ME/JsonData/` (plain JSON — easy to copy and back up, and directly readable by the Android app):
 
@@ -166,18 +183,18 @@ Data lives under `%LOCALAPPDATA%/ME/JsonData/` (plain JSON — easy to copy and 
 
 ---
 
-## Install & Run
+## 🚀 Install & Run
 
-### Requirements
+### ✅ Requirements
 
 - Windows 10/11
 - .NET 8.0 Runtime
 
-### Download
+### ⬇️ Download
 
 Grab the latest prebuilt zip from [Releases](https://github.com/nailao946/me-personal-management-desktop/releases/latest), unzip and run `ME.exe`.
 
-### Build from source
+### 🔨 Build from source
 
 ```bash
 # clone
@@ -191,7 +208,7 @@ dotnet build "ME\ME.csproj"
 dotnet run --project "ME\ME.csproj"
 ```
 
-### Release build
+### 📦 Release build
 
 ```bash
 dotnet publish "ME\ME.csproj" -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true
@@ -199,7 +216,7 @@ dotnet publish "ME\ME.csproj" -c Release -r win-x64 --self-contained true -p:Pub
 
 ---
 
-## Design Style
+## 🎨 Design Style
 
 - **iOS/macOS style**: rounded cards (12px), soft shadows, clean layout
 - **Dark mode**: full dark theme, all UI elements adapted
@@ -210,7 +227,7 @@ dotnet publish "ME\ME.csproj" -c Release -r win-x64 --self-contained true -p:Pub
 
 ---
 
-## Contact
+## 📬 Contact
 
 - 🔗 GitHub: [github.com/nailao946/me-personal-management-desktop](https://github.com/nailao946/me-personal-management-desktop)
 - 📱 WeChat: `shuaim888888` (tap the WeChat number in Settings to copy)
@@ -219,13 +236,13 @@ Feedback, issues and PRs are welcome — in either language!
 
 ---
 
-## License
+## 📄 License
 
 MIT
 
 ---
 
-## Recent Updates
+## 🗓️ Recent Updates
 
 ### v2.3.19
 
@@ -287,3 +304,7 @@ MIT
 - Android companion (v2.4.38): same statistics on the Review screen, "All" time stats as a 12-month monthly bar chart, fixed the check-in heatmap never lighting up for recurring tasks
 
 📖 Full changelog (Chinese): [README_CN.md](README_CN.md) · 📱 Android version: [ME-PE](https://github.com/nailao946/me-personal-management-android)
+
+---
+
+⭐️ From [nailao946](https://github.com/nailao946)

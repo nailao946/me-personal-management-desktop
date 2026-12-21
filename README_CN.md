@@ -1,16 +1,16 @@
 <div align="center">
 
-# ME — 个人管理系统（目标 · 任务 · 时间 · 健康）
+# 🎯 ME — 个人管理系统（目标 · 任务 · 时间 · 健康）
 
 **简体中文** | [English](README.md)
 
 一款纯本地运行的个人管理系统（Windows 桌面端），帮助你规划目标、追踪时间、管理任务、记录健康数据，保护你的隐私数据安全。
 
-[![Release](https://img.shields.io/github/v/release/nailao946/me-personal-management-desktop)](https://github.com/nailao946/me-personal-management-desktop/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/nailao946/me-personal-management-desktop/total)](https://github.com/nailao946/me-personal-management-desktop/releases/latest)
-![.NET 8](https://img.shields.io/badge/.NET-8-blue)
-![Platform](https://img.shields.io/badge/Platform-Windows%20WPF-purple)
-![License](https://img.shields.io/badge/License-MIT-green)
+[![Release](https://img.shields.io/github/v/release/nailao946/me-personal-management-desktop?style=flat-square)](https://github.com/nailao946/me-personal-management-desktop/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/nailao946/me-personal-management-desktop/total?style=flat-square)](https://github.com/nailao946/me-personal-management-desktop/releases/latest)
+![.NET 8](https://img.shields.io/badge/.NET-8-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Windows%20WPF-0078D6?style=flat-square&logo=windows&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 [![Stars](https://img.shields.io/github/stars/nailao946/me-personal-management-desktop?style=social)](https://github.com/nailao946/me-personal-management-desktop/stargazers)
 
 **⬇️ [下载最新版](https://github.com/nailao946/me-personal-management-desktop/releases/latest)** · 📱 [安卓版 ME-PE](https://github.com/nailao946/me-personal-management-android)
@@ -19,7 +19,18 @@
 
 ---
 
-## 功能概览
+## ✨ 亮点
+
+- 🔒 **纯本地存储**：JSON 明文保存于 `%LOCALAPPDATA%/ME/JsonData/`，无数据库、无账号、无遥测
+- 🧩 **八大模块一体**：任务、目标、日历、目标地图、定期盘点、时间追踪、健康、设置
+- 💚 **内置健康管理**：睡眠、身体测量、喝水、心情、尿酸、锻炼、久坐、用药、对比图表与 AI 分析
+- 📱 **桌面端 + 安卓端互通**：安卓版读写同一套 JSON 格式，数据可直接迁移
+- ☁️ **可选云同步**：GitHub / Gitee / WebDAV，带防覆盖保护与冲突处理
+- 🤖 **自带 AI 供应商**：DeepSeek / 通义 / 智谱或任意 OpenAI 兼容服务，API Key 经 DPAPI 加密
+
+---
+
+## 🧩 功能概览
 
 | 模块 | 功能 |
 |------|------|
@@ -34,7 +45,7 @@
 
 ---
 
-## 健康模块（💚）
+## 💚 健康模块
 
 仿照苹果健康 App 的健康管理功能，纯本地存储：
 
@@ -52,7 +63,7 @@
 | 📊 对比 | 多选健康参数（喝水/睡眠/体重/尿酸/心情）叠加趋势对比，直观看出关联 |
 | 🤖 AI 分析 | 把所选参数数据发给 AI 分析相关性（支持 DeepSeek 等多供应商，见"设置 → AI 分析"） |
 
-### 健康数据导入（小米运动健康）
+### 📥 健康数据导入（小米运动健康）
 
 小米官方未开放实时接口，唯一官方数据通道为 **隐私中心导出**：
 
@@ -62,7 +73,7 @@
 
 ---
 
-## 核心功能详解
+## 🔍 核心功能详解
 
 ### 📋 任务管理
 
@@ -122,7 +133,7 @@
 
 ---
 
-## 技术栈
+## 🛠️ 技术栈
 
 | 类别 | 技术 |
 |------|------|
@@ -136,7 +147,13 @@
 | 选色 | Windows Forms ColorDialog |
 | AI | OpenAI 兼容 Chat Completions API（DeepSeek 等） |
 
-### 项目依赖
+![C#](https://img.shields.io/badge/C%23-333333?style=flat-square&logo=csharp&logoColor=white)
+![.NET 8](https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat-square)
+![ModernWpf](https://img.shields.io/badge/ModernWpf-0.9.6-0078D6?style=flat-square)
+![JSON](https://img.shields.io/badge/Storage-Local%20JSON-000000?style=flat-square&logo=json&logoColor=white)
+
+### 📦 项目依赖
 
 ```xml
 <PackageReference Include="ModernWpfUI" Version="0.9.6" />
@@ -146,7 +163,7 @@
 
 ---
 
-## 数据存储
+## 💾 数据存储
 
 数据存储在 `%LOCALAPPDATA%/ME/JsonData/` 目录下（纯 JSON，可直接复制备份，也方便后续安卓端读取同步）：
 
@@ -168,14 +185,14 @@
 
 ---
 
-## 安装运行
+## 🚀 安装运行
 
-### 环境要求
+### ✅ 环境要求
 
 - Windows 10/11
 - .NET 8.0 Runtime
 
-### 从源码构建
+### 🔨 从源码构建
 
 ```bash
 # 克隆项目
@@ -189,7 +206,7 @@ dotnet build "ME\ME.csproj"
 dotnet run --project "ME\ME.csproj"
 ```
 
-### 发布
+### 📦 发布
 
 ```bash
 dotnet publish "ME\ME.csproj" -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true
@@ -197,7 +214,7 @@ dotnet publish "ME\ME.csproj" -c Release -r win-x64 --self-contained true -p:Pub
 
 ---
 
-## 设计风格
+## 🎨 设计风格
 
 - **iOS/macOS 风格**：圆角卡片（12px）、柔和阴影、简洁布局
 - **深色模式**：完整深色主题支持，所有界面元素适配
@@ -208,7 +225,7 @@ dotnet publish "ME\ME.csproj" -c Release -r win-x64 --self-contained true -p:Pub
 
 ---
 
-## 联系作者
+## 📬 联系作者
 
 - 🔗 GitHub：[github.com/nailao946/me-personal-management-desktop](https://github.com/nailao946/me-personal-management-desktop)
 - 📱 微信：`shuaim888888`（点击设置页微信号可复制）
@@ -217,14 +234,16 @@ dotnet publish "ME\ME.csproj" -c Release -r win-x64 --self-contained true -p:Pub
 
 ---
 
-## License
+## 📄 License
 
 MIT
 
 
 ---
 
-## v2.0.0 更新日志
+## 🗓️ 更新日志
+
+### v2.0.0
 
 - **UI 库迁移**：ModernWpf → [WPF-UI (lepoco)](https://github.com/lepoco/wpfui) Fluent 主题，深浅色跟随主题切换，修复夜间模式黑字问题
 - **GitHub 免费云同步**：设置 → GitHub 云同步，数据上传到自己的私有仓库（Token DPAPI 加密保存，支持自定义代理），与安卓端互通
@@ -236,7 +255,7 @@ MIT
 
 ---
 
-## v2.1.0 更新日志
+### v2.1.0
 
 - **窗口边框修复**：去掉窗口外圈投影留边，边框贴住窗口最边缘，不再有黑色一圈
 - **GitHub 账号授权登录**：设置 → GitHub 云同步 →「账号授权登录」，自动打开网页登录并点 Authorize 即可拿 Token（GitHub Device Flow，OAuth App「ME 目标地图」），无需再手动创建 PAT；仍保留手动填 Token 和退出登录
@@ -246,7 +265,7 @@ MIT
 
 ---
 
-## v2.2.0 更新日志
+### v2.2.0
 
 - **GitHub 一键云同步**：账号授权登录成功后自动在你的账号下创建私有仓库 **ME-OKR** 并写入配置（已存在则直接用），上传/下载时若仓库未配置也会自动补建——登录完就能直接上传/下载，无需手填仓库名
 - **自定义模块弹窗显示修复**：输入框/下拉框统一显式高度，图标 emoji 强制 Segoe UI Emoji 字体，文字与符号不再被裁一半（原因见下）
@@ -255,7 +274,7 @@ MIT
 
 ---
 
-## v2.2.1 更新日志
+### v2.2.1
 
 - **修复自动建仓 HTTP 403**：登录后拉取账号名、创建 ME-OKR 仓库的请求此前漏带 Authorization 头（被 GitHub 当匿名请求限流拒绝），已修复——账号授权登录后自动建仓/配置现在可以正常走通
 - **仓库名只填 ME-OKR 即可**：不再强制 owner/name 格式，上传/下载时自动补当前账号前缀（nailao946/ME-OKR）；仓库输入框默认值即为 ME-OKR
@@ -264,7 +283,7 @@ MIT
 
 ---
 
-## v2.3.0 更新日志
+### v2.3.0
 
 - **两端功能对齐（PC ↔ 安卓互通）**：
   - 心情五档统一（1=😢…5=😄，与安卓端一致；旧 0-3 记录显示时自动换算），同步到手机不再错位
@@ -277,7 +296,7 @@ MIT
 
 ---
 
-## v2.3.1 更新日志
+### v2.3.1
 
 - **启动自动同步**：GitHub 云同步新增「启动软件时自动同步」开关（默认开启）——每次打开软件后台自动比对每个文件，云端较新的下载到本地、本地较新的上传到云端、两边都改过的跳过并提示，保证两边总是最新（设置页会显示本次启动的同步结果）
 - **设置页分类整理**：GitHub 云同步并入「数据与备份」分类；删除旧「云同步」卡（其中小米健康导入移入数据备份卡，保留可用）
@@ -286,29 +305,29 @@ MIT
 
 ---
 
-## v2.3.2 更新日志
+### v2.3.2
 
 - 目标模型新增 `TimeTagId`（绑定时间标签）字段，与安卓端 v2.4.0 互通：安卓端给目标绑定时间标签后，PC 可正常读保该字段不丢失（PC 端绑定界面下一版补充）
 - 安卓版 v2.4.0：[github.com/nailao946/me-personal-management-android](https://github.com/nailao946/me-personal-management-android)（打卡率修复、左滑内圆角、拖动修复与落点虚影、目标拖动排序、量化交互对齐 PC、任务条时间标签、目标绑定时间标签、时间标签按钮组+管理、全色 HSV 调色盘、日期条紧凑+今天按钮）
 
 ---
 
-## v2.3.3 更新日志
+### v2.3.3
 
 - 设置页右侧内容面板固定伸展宽度（原来收缩到内容宽度，导致只有一张卡的页面如"外观"比"数据备份"短）——现在每个分类页里的功能卡都等长、和最宽的页一致
 
-## v2.3.4 更新日志
+### v2.3.4
 
 - **应用与仓库统一更名 ME**：窗口标题、托盘、关于页、健康报告落款全部改为「ME」（个人管理系统）；GitHub 源码仓库 OKR → **ME**，云同步数据仓库 ME-OKR → **ME-Data**（旧配置自动迁移，手机端同步不受影响）
 
-## v2.3.5 更新日志
+### v2.3.5
 
 - **关于页新增「提意见 / Bug」反馈入口**：点击打开反馈弹窗，写完建议或问题一键提交，直接作为 Issue 创建到项目 GitHub 仓库（github.com/nailao946/me-personal-management-desktop）
   - 复用「数据与备份」中已绑定的 GitHub 账号（任何账号都能在公开仓库提 issue，无需仓库写权限）
   - 第一行自动作为 Issue 标题（过长截断），正文末尾自动附上版本号与系统信息，便于定位问题
   - 未绑定 GitHub / 内容为空 / 网络失败均给出明确提示，提交中按钮禁用防重复提交
 
-## v2.3.16 更新日志
+### v2.3.16
 
 - **任务完成分组按完成日期显示**：单次任务和量化任务达到总目标后，完成当天进入「今日已完成」，之后永久归入「过去完成」，任务条显示「完成于 yyyy-MM-dd」；回看完成前日期时仍显示为进行中
 - **今日目标与日历统计按日期过滤**：今日目标只列出当天出现的任务，未设置每日目标的量化任务不参与该统计；日历统计同步采用当天任务口径
@@ -317,15 +336,15 @@ MIT
 - **云同步升级为三端并行**：PC 会同时同步所有已配置的 GitHub、Gitee、WebDAV；反馈逐一列出每个平台的上传/下载/合并/冲突和失败原因
 - **计时、专注、打卡、健康、喝水记录支持条目级合并**：新增 Uid，全局唯一记录在电脑和手机同时产生时自动合并，不再整文件覆盖丢失；旧记录会在合并时自动补 Uid
 
-## v2.3.15 更新日志
+### v2.3.15
 
 - **修复 WebDAV（坚果云）上传报 HTTP 409 的问题**：坚果云等 WebDAV 服务不会隐式创建父目录——目标文件夹不存在时上传一律 409（AncestorsNotFound），而旧版把建目录请求的 409 误当成「目录已存在、可以继续」，导致目录没建成、每个文件都上传失败。现在上传前会逐级创建同步目录，上传遇 409 也会自动重建目录并重试一次；服务器地址留空时默认就是坚果云，切换到 WebDAV 时自动填好 https://dav.jianguoyun.com/dav/，不用再手动输入
 
-## v2.3.14 更新日志
+### v2.3.14
 
 - **修复 Gitee 上传报「sha is missing」导致 0/15 全部失败的问题**：Gitee 的接口与 GitHub 不同——新建文件必须用 POST，PUT 只用于更新且必须携带文件 sha（不带 sha 一律报 400，即使文件并不存在）。此前新建文件走了不带 sha 的 PUT，首次上传全部失败。现新建改走 POST，撞上已存在时自动取最新 sha 转更新；GitHub / WebDAV 行为不变，Gitee 仓库依旧与安卓端互通
 
-## v2.3.13 更新日志
+### v2.3.13
 
 - **定期盘点统计口径重做**：「完成任务」改为「完成数 / 总任务数」，总任务数只算当天该做的任务——周六周日的循环任务周一不计入、子任务不计入、未设每日目标的量化任务不计入；完成率 = 完成任务 ÷ 总任务数。量化任务设了每日目标（如 1）后，当天打卡达到每日目标就算入完成；已达标结束的量化任务只算到达标当天为止
 - **定期盘点「时间投入」「完成率」新增「较上期」**：本周比上周、本月比上月、今天比昨天；加上原有「完成任务」的较上期，三张卡片都能一眼看到涨跌（绿升红降）
@@ -334,7 +353,7 @@ MIT
 - **量化每日目标按天记录**：无周期的量化任务设了每日目标后，打卡当日增量达到每日目标即记录一条当日完成——打卡详情图与盘点统计都能按天看到量化任务的完成情况
 - 安卓端同步优化（v2.4.38）：盘点页同口径统计与「较上期」、时间统计「全部」改为近 12 个月月度柱状图、修复打卡图周期任务永不亮格的问题
 
-## v2.3.12 更新日志
+### v2.3.12
 
 - **任务/子任务/目标新增「打卡详情」**：任务页与目标页的任务卡、子任务卡、目标卡右上角都有 ℹ️ 详细图标，点开即见「打卡图」——近 16 周每天一格的热力格，亮色=当天已完成、灰色=当天该做未做、浅色=无安排，鼠标悬停看具体日期；一目了然哪些天坚持了、哪些天漏了。窗口顶部还有统计卡：累计完成天数、连续打卡天数、近 30 天完成率（目标按「当天有任一关联任务完成」计算）
 - **任务/目标的编辑、子任务、删除按钮全部换成图标**（ℹ️ 详情 / ✎ 编辑 / ＋ 添加 / 🗑 删除），界面更清爽，悬停显示文字说明
@@ -342,36 +361,36 @@ MIT
 - **任务列表的任务名前并排显示两枚标签**：目标标签 + 时间标签（如「考研 数学 任务名」）；截止时间前新增该时间标签的累计用时（⌚ 12h30m，口径与目标管理界面一致）
 - **目标管理界面的任务/子任务名称前也加上时间标签徽章**（与目标条的目标标签徽章同款并排），原信息行里的小圆点改为徽章，不再重复显示
 
-## v2.3.11 更新日志
+### v2.3.11
 
 - **新增 Gitee 与 WebDAV（坚果云）两种云同步方式**：设置 → 数据与备份的「同步方式」下拉可在 GitHub / Gitee / WebDAV 之间切换，与安卓端互通——Gitee 国内直连速度快（粘贴 gitee.com 私人令牌即可，自动建仓），WebDAV 支持坚果云、Nextcloud、群晖等任意网盘（填账号 + 应用密码，坚果云在「安全选项」生成应用密码）；三种方式的防覆盖保护、智能同步、启动自动同步、状态球表现完全一致，数据文件布局相同，换方式不丢数据
 - **应用图标更换**：桌面端图标换成与安卓端一致的「目标地图」图标（蓝色圆底 + 白色同心圆环 + 中心点），任务栏、资源管理器、托盘图标同步更新
 - 代理设置改为三种同步方式通用（GitHub / Gitee / WebDAV 均生效）
 
-## v2.3.10 更新日志
+### v2.3.10
 
 - **修复网页已授权、软件却一直停在「等待」的问题**：GitHub 要求轮询取令牌的间隔不得小于规定值（返回 slow_down 时还会更宽），此前软件按固定 5 秒轮询、收到 slow_down 也没有放慢——一旦触发过一次限流，之后每次轮询都「过快」，GitHub 一直拒绝返回令牌，网页明明授权成功、软件却永远等待。现在轮询间隔会跟随 GitHub 的要求动态放宽（并多留 1 秒余量抵消网络抖动），授权完成后能立刻拿到令牌
 - **网络抖动不再打断授权**：轮询途中遇到网络超时/抖动不再直接报错终止，改为静默自动重试到授权码过期；连续失败会提示「网络不稳定，仍在自动重试」，网络恢复后自动继续。同时避免上一次请求未返回时叠加发送新请求
 - **授权完成更快**：拿到令牌后先立即保存（登录即刻生效），GitHub 用户名改为后台补拉——此前拉取用户名超时（最长 40 秒）会拖住整个登录完成的提示
 
-## v2.3.9 更新日志
+### v2.3.9
 
 - **左下角新增云同步状态球**：小圆点实时反映同步状态——灰=未绑定/未同步，绿色呼吸闪烁=同步中，绿=已同步，红=同步失败；鼠标悬停显示最近一次同步结果，点一下立即触发一次完整云同步（先上传后下载，自动逐文件比较新旧，只传有变化的部分）
 - **同步轻提示（HUD）**：通过状态球触发的同步完成后，左下角弹出一条轻提示并自动淡出，不打断当前界面；同步失败同样红点提示
 - 设置页里的上传/下载、启动自动同步的结果也会同步反映到状态球颜色；未绑定 GitHub 时点状态球直接跳到「设置 → 数据与备份」
 
-## v2.3.8 更新日志
+### v2.3.8
 
 - **修复云同步下载报 401 的体验**：GitHub 返回 401（令牌被撤销或过期）时，上传/下载/同步/反馈不再显示 GitHub 原始 JSON 报错，改为直接提示「GitHub 授权已失效，请在上方点重新授权重新登录一次即可恢复」；本机令牌读取失败也同样给出可操作指引
 - **GitHub 令牌自动续期**：GitHub App 开启「令牌过期」后，用户令牌 8 小时就失效（这正是本次下载报 401 的原因）——现在授权时保存 refresh_token，令牌到期前 10 分钟自动换新，上传/下载/同步/反馈请求前都会静默续期，不再需要每 8 小时手动重新授权
 
-## v2.3.7 更新日志
+### v2.3.7
 
 - **关于页新增版本检测**：点「检查更新」对比 GitHub Releases 上发布的最新版本与本机版本——发现新版本时显示「点此前往下载」，点击直达发布页；已是最新、仓库未发布过版本、网络失败均有明确提示
 - 检测匿名访问公开仓库 API，无需登录绑定；若「数据与备份」的云同步配置了代理，检测请求自动走同一代理
 - 版本号从发布的 tag、Release 标题、附件文件名（如 ME-v2.3.7.zip）中自动提取并取最大值，预发布 Release 也参与比较
 
-## v2.3.6 更新日志
+### v2.3.6
 
 - **反馈弹窗全面升级（参考成熟软件的 Issue 表单）**：
   - 窗口加大（640×680），详细描述编辑框占满剩余空间
@@ -380,3 +399,7 @@ MIT
   - 内容框按类型**预填规范模板**（Bug：问题描述/复现步骤/期望结果/实际结果；建议：建议内容/使用场景），切换类型且未编辑时自动替换，不覆盖已写内容
   - 提交正文格式化为 Markdown（**反馈类型** + 用户内容 + 版本/系统落款），规范到 AI 可直接理解分析
   - 空内容/模板原文未修改/网络失败均有明确提示，防重复提交
+
+---
+
+⭐️ From [nailao946](https://github.com/nailao946)
